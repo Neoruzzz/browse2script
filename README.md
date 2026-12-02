@@ -1,17 +1,18 @@
 <p align="center">
-  <h1>browse2script</h1>
-  <p><strong>Turn a real browser flow into a reviewable implementation brief.</strong></p>
-  <p>
-    <a href="README.ru.md">Русский</a> ·
-    <strong>English</strong>
-  </p>
-  <p>
-    <img alt="Node.js >= 22" src="https://img.shields.io/badge/Node.js-%3E%3D22-339933?logo=node.js&logoColor=white">
-    <img alt="Zero dependencies" src="https://img.shields.io/badge/dependencies-0-brightgreen">
-    <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-blue">
-    <img alt="Tests included" src="https://img.shields.io/badge/tests-included-brightgreen">
-    <img alt="Status beta" src="https://img.shields.io/badge/status-beta-orange">
-  </p>
+  <a href="README.ru.md">Русский</a> ·
+  <strong>English</strong>
+</p>
+
+<h1 align="center">browse2script</h1>
+
+<p align="center"><strong>Turn a real browser flow into a reviewable implementation brief.</strong></p>
+
+<p align="center">
+  <img alt="Node.js 22+" src="https://img.shields.io/badge/Node.js-22%2B-339933?logo=node.js&amp;logoColor=white">
+  <img alt="Zero dependencies" src="https://img.shields.io/badge/dependencies-0-brightgreen">
+  <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-blue">
+  <img alt="Tests included" src="https://img.shields.io/badge/tests-included-brightgreen">
+  <img alt="Status beta" src="https://img.shields.io/badge/status-beta-orange">
 </p>
 
 ---
