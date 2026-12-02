@@ -7,6 +7,8 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      B2S_NO_SANDBOX: "1"
     strategy:
       fail-fast: false
       matrix:

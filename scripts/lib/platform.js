@@ -143,9 +143,12 @@ function launchBrowser(options = {}) {
     '--disable-features=Translate,MediaRouter,OptimizationHints',
     '--window-size=1440,900',
   ];
-  if (options.headless) args.push('--headless=new', '--disable-gpu');
+  if (options.headless) args.push('--headless=new', '--disable-gpu', '--disable-dev-shm-usage');
   if (options.extraArgs) args.push(...options.extraArgs);
-  if (typeof process.getuid === 'function' && process.getuid() === 0) args.push('--no-sandbox');
+  const needsNoSandbox = (typeof process.getuid === 'function' && process.getuid() === 0)
+    || process.env.CI
+    || process.env.B2S_NO_SANDBOX === '1';
+  if (needsNoSandbox && !args.includes('--no-sandbox')) args.push('--no-sandbox', '--disable-setuid-sandbox');
   args.push(options.url || 'about:blank');
 
   if (!options.headless && IS_LINUX && !process.env.DISPLAY && !process.env.WAYLAND_DISPLAY) {
