@@ -95,7 +95,7 @@ plan.md ──► пользователь подтверждает / прави
 ### Как скилл OpenCode
 
 ```bash
-git clone <your-repo-url> ~/Projects/browse2script
+git clone https://github.com/Neoruzzz/browse2script ~/Projects/browse2script
 ln -s ~/Projects/browse2script ~/.config/opencode/skills/browse2script
 ```
 
@@ -104,7 +104,7 @@ OpenCode ищет скиллы в `~/.config/opencode/skills/`. В папке д
 ### Как скилл Claude Code
 
 ```bash
-git clone <your-repo-url> ~/.claude/skills/browse2script
+git clone https://github.com/Neoruzzz/browse2script ~/.claude/skills/browse2script
 ```
 
 Или сделай симлинк, как выше.
@@ -114,7 +114,7 @@ Windows: скопируй или склонируй папку в `%USERPROFILE%
 ### Из исходников
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Neoruzzz/browse2script
 cd browse2script
 node scripts/browse2script.js doctor
 ```

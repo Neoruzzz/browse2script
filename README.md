@@ -95,7 +95,7 @@ No `npm install`. No build step. No runtime dependencies.
 ### As an OpenCode skill
 
 ```bash
-git clone <your-repo-url> ~/Projects/browse2script
+git clone https://github.com/Neoruzzz/browse2script ~/Projects/browse2script
 ln -s ~/Projects/browse2script ~/.config/opencode/skills/browse2script
 ```
 
@@ -104,7 +104,7 @@ OpenCode discovers skills in `~/.config/opencode/skills/`. The folder must conta
 ### As a Claude Code skill
 
 ```bash
-git clone <your-repo-url> ~/.claude/skills/browse2script
+git clone https://github.com/Neoruzzz/browse2script ~/.claude/skills/browse2script
 ```
 
 Or symlink it the same way as above.
@@ -114,7 +114,7 @@ Windows: copy or clone the folder to `%USERPROFILE%\.claude\skills\browse2script
 ### From source
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Neoruzzz/browse2script
 cd browse2script
 node scripts/browse2script.js doctor
 ```
