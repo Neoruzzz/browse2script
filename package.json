@@ -1,0 +1,30 @@
+{
+  "name": "browse2script",
+  "version": "0.1.0",
+  "description": "Guided browser-flow capture for AI agents: record actions, API calls, bundles and auth, then produce a human-reviewable implementation plan.",
+  "license": "MIT",
+  "author": "browse2script contributors",
+  "keywords": [
+    "ai-agent",
+    "browser-automation",
+    "cdp",
+    "playwright",
+    "web-scraping",
+    "recording",
+    "skill"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "browse2script": "scripts/browse2script.js",
+    "b2s": "scripts/browse2script.js"
+  },
+  "scripts": {
+    "doctor": "node scripts/browse2script.js doctor",
+    "smoke": "node test/smoke.js",
+    "smoke:har": "node test/har-smoke.js",
+    "smoke:cli": "node test/cli-smoke.js",
+    "test": "node test/smoke.js && node test/har-smoke.js && node test/cli-smoke.js"
+  }
+}

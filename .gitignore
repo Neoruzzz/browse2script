@@ -1,0 +1,7 @@
+node_modules/
+b2s-runs/
+cdp-captures/
+recon/
+*.jsonl
+secrets.env
+screenshots/
